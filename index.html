@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Zambia Smallholder Farmer Income Study | Mutila Kasonkomona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root{--black:#090c0f;--dark:#0e1318;--card:#131a22;--border:#1e2a35;--gold:#c9a84c;--white:#f0ece4;--muted:#6b7a8d;--teal:#2a8f6f;--red:#c0392b;--blue:#2e86ab;--orange:#e67e22;}
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--black);color:var(--white);font-family:'DM Sans',sans-serif;font-weight:300;line-height:1.7;}
+  header{background:var(--dark);border-bottom:1px solid var(--border);padding:3rem 2rem 2.5rem;text-align:center;}
+  .back-link{display:inline-block;font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-bottom:2rem;}
+  .back-link:hover{color:var(--gold);}
+  .project-tag{font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--orange);margin-bottom:1rem;}
+  h1{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:900;line-height:1.1;margin-bottom:1rem;max-width:720px;margin-left:auto;margin-right:auto;}
+  h1 span{color:var(--gold);}
+  .meta{display:flex;justify-content:center;gap:2rem;flex-wrap:wrap;margin-top:1.5rem;}
+  .meta-item{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;color:var(--muted);}
+  .meta-item strong{color:var(--white);}
+  main{max-width:900px;margin:0 auto;padding:3.5rem 2rem 5rem;}
+  .kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);margin-bottom:3.5rem;}
+  .kpi-card{background:var(--card);padding:1.5rem;text-align:center;}
+  .kpi-value{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:900;line-height:1;margin-bottom:0.4rem;}
+  .kpi-label{font-family:'DM Mono',monospace;font-size:0.62rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);}
+  h2{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--white);margin-bottom:1rem;padding-bottom:0.6rem;border-bottom:1px solid var(--border);}
+  h3{font-family:'DM Mono',monospace;font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin:1.8rem 0 0.6rem;}
+  p{color:#b0aaa0;margin-bottom:1rem;font-size:0.95rem;}
+  section{margin-bottom:3.5rem;}
+  .chart-block{background:var(--dark);border:1px solid var(--border);padding:1.5rem;margin:1.5rem 0;text-align:center;}
+  .chart-block img{width:100%;height:auto;display:block;}
+  .chart-caption{font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);margin-top:0.8rem;}
+  .finding{background:var(--card);border-left:3px solid var(--gold);padding:1rem 1.5rem;margin-bottom:1rem;font-size:0.9rem;color:#b0aaa0;}
+  .finding strong{color:var(--white);}
+  .finding.teal{border-left-color:var(--teal);}
+  .finding.red{border-left-color:var(--red);}
+  .finding.orange{border-left-color:var(--orange);}
+  .rec-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0;}
+  .rec-card{background:var(--card);border:1px solid var(--border);padding:1.2rem 1.5rem;}
+  .rec-card .icon{font-size:1.4rem;margin-bottom:0.5rem;}
+  .rec-card .name{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.08em;color:var(--gold);margin-bottom:0.4rem;}
+  .rec-card .desc{font-size:0.8rem;color:var(--muted);line-height:1.55;}
+  .tools-row{display:flex;gap:0.6rem;flex-wrap:wrap;margin-top:1rem;}
+  .tool-chip{background:var(--card);border:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.08em;padding:0.3rem 0.8rem;color:var(--gold);}
+  pre{background:var(--card);border:1px solid var(--border);padding:1.2rem 1.5rem;overflow-x:auto;font-family:'DM Mono',monospace;font-size:0.78rem;line-height:1.65;color:#9db8cc;margin:1rem 0;}
+  .cm{color:var(--muted);}.ck{color:var(--gold);}.cs{color:var(--teal);}
+  footer{text-align:center;padding:2rem;border-top:1px solid var(--border);font-family:'DM Mono',monospace;font-size:0.68rem;letter-spacing:0.1em;color:var(--muted);}
+  footer a{color:var(--gold);text-decoration:none;}
+  @media(max-width:640px){.kpi-grid{grid-template-columns:1fr 1fr;}.rec-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html" class="back-link">← Back to Portfolio</a>
+  <div class="project-tag">Field Research · Agricultural Economics · Household Survey</div>
+  <h1>Zambia Smallholder Farmer<br/><span>Household Income Study</span></h1>
+  <div class="meta">
+    <div class="meta-item"><strong>Author</strong> &nbsp;Mutila Kasonkomona</div>
+    <div class="meta-item"><strong>Tools</strong> &nbsp;Python, Pandas, Matplotlib</div>
+    <div class="meta-item"><strong>Context</strong> &nbsp;600 Households · 5 Provinces</div>
+    <div class="meta-item"><strong>Year</strong> &nbsp;2025</div>
+  </div>
+</header>
+<main>
+  <div class="kpi-grid">
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--gold);">600</div><div class="kpi-label">Households Surveyed</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--gold);">5</div><div class="kpi-label">Provinces Covered</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--teal);">60.2%</div><div class="kpi-label">Food Secure</div></div>
+    <div class="kpi-card"><div class="kpi-value" style="color:var(--teal);">1.4x</div><div class="kpi-label">Irrigation Income Boost</div></div>
+  </div>
+
+  <section>
+    <h2>Project Overview</h2>
+    <p>Agriculture employs over 50% of Zambia's workforce, yet smallholder farmers remain among the most economically vulnerable households in the country. Understanding what drives income differences between farming households is critical for designing effective livelihood programmes, agricultural subsidies, and food security interventions.</p>
+    <p>This study simulates a 600-household field survey across five predominantly agricultural provinces — Eastern, Northern, Luapula, Western, and Muchinga. It analyses the relationship between farming inputs (fertilizer, irrigation, land size), education level, crop selection, and household income — producing findings and policy recommendations in the format used by organisations like IPA Zambia, ZIPAR, and the World Bank.</p>
+    <div class="tools-row">
+      <span class="tool-chip">Python 3</span><span class="tool-chip">Pandas</span><span class="tool-chip">Matplotlib</span><span class="tool-chip">NumPy</span><span class="tool-chip">Statistical Analysis</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research Questions</h2>
+    <p>The study was designed to answer four core questions that development organisations and agricultural programmes need evidence on:</p>
+    <div class="finding"><strong>1.</strong> What is the income differential between farming households that use fertilizer and those that do not?</div>
+    <div class="finding"><strong>2.</strong> How much does access to irrigation change household income outcomes?</div>
+    <div class="finding"><strong>3.</strong> Does education level predict income among smallholder farming households?</div>
+    <div class="finding"><strong>4.</strong> Which provinces have the highest poverty concentration and food insecurity rates?</div>
+  </section>
+
+  <section>
+    <h2>Dashboard & Visualisations</h2>
+    <h3>9-Panel Research Report Dashboard</h3>
+    <p>The dashboard covers income by province, income distribution relative to the poverty line, poverty rate by province, education-income relationship, impact of fertilizer and irrigation, food security distribution, land size correlation with income, main crop breakdown, and mobile money adoption by income group.</p>
+    <div class="chart-block">
+      <img src="field_research_dashboard.png" alt="Zambia Smallholder Farmer Income Study Dashboard"/>
+      <div class="chart-caption">Fig 1. Nine-panel research dashboard — 600 households, 5 provinces, Eastern Zambia focus</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Code Sample</h2>
+<pre><span class="cm"># Income modelled by farming inputs and education</span>
+income = np.array([
+    base_income
+    * (1.35 <span class="ck">if</span> edu[i] == <span class="cs">"Tertiary"</span> <span class="ck">else</span> 1.15 <span class="ck">if</span> edu[i] == <span class="cs">"Secondary"</span> <span class="ck">else</span> 1.0)
+    * (1.0 + land_acres[i] * 0.12)
+    * (1.25 <span class="ck">if</span> fertilizer[i] == <span class="cs">"Yes"</span> <span class="ck">else</span> 1.0)
+    * (1.40 <span class="ck">if</span> irrigation[i] == <span class="cs">"Yes"</span> <span class="ck">else</span> 1.0)
+    * np.random.uniform(0.7, 1.3)
+    <span class="ck">for</span> i <span class="ck">in</span> range(n)
+])
+
+<span class="cm"># Land size vs income correlation</span>
+corr = df[<span class="cs">"land_acres"</span>].corr(df[<span class="cs">"monthly_income_zmw"</span>])
+<span class="ck">print</span>(f<span class="cs">"r = {corr:.2f}"</span>)</pre>
+    <p>Full source code on <a href="https://github.com/CodeWithRas" style="color:var(--gold);">GitHub →</a></p>
+  </section>
+
+  <section>
+    <h2>Key Findings</h2>
+    <div class="finding teal"><strong>1. Irrigation is the single biggest income driver — a 1.4x boost.</strong><br/>Households with irrigation access earned 40% more on average than non-irrigated households — even controlling for land size and education. Yet only 18% of surveyed households had irrigation access, pointing to a major infrastructure gap.</div>
+    <div class="finding orange"><strong>2. Fertilizer use increases income by 25% on average.</strong><br/>Despite its impact, 52% of households did not use fertilizer — likely due to cost and access barriers. Fertilizer subsidy programmes targeting these households could have significant income effects.</div>
+    <div class="finding"><strong>3. Education predicts income even in farming households.</strong><br/>Households headed by someone with secondary or tertiary education earned significantly more — likely due to better market access, record-keeping, and decision-making. Adult literacy and financial skills training are underinvested interventions.</div>
+    <div class="finding red"><strong>4. Luapula and Western provinces show the highest food insecurity concentration.</strong><br/>These provinces had the lowest median incomes and highest rates of food insecurity — consistent with their geographic remoteness, flooding risk, and limited market access. Targeted programme investment in these areas is warranted.</div>
+  </section>
+
+  <section>
+    <h2>Policy Recommendations</h2>
+    <div class="rec-grid">
+      <div class="rec-card">
+        <div class="icon">💧</div>
+        <div class="name">Expand Irrigation Access</div>
+        <div class="desc">Prioritise small-scale irrigation infrastructure in Eastern and Northern provinces where potential income gains are highest relative to current access rates.</div>
+      </div>
+      <div class="rec-card">
+        <div class="icon">🌱</div>
+        <div class="name">Fertilizer Subsidy Targeting</div>
+        <div class="desc">Target input subsidy programmes at the 52% of non-fertilizer-using households, particularly in Luapula and Western provinces where poverty rates are highest.</div>
+      </div>
+      <div class="rec-card">
+        <div class="icon">📱</div>
+        <div class="name">Mobile Money Expansion</div>
+        <div class="desc">Low-income households show significantly lower mobile money adoption. Digital financial inclusion programmes can improve market access and reduce income volatility.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>Mutila Kasonkomona &nbsp;·&nbsp; Data Analyst, Lusaka &nbsp;·&nbsp;<a href="https://github.com/CodeWithRas">GitHub</a> &nbsp;·&nbsp;<a href="mailto:officialmutila@gmail.com">officialmutila@gmail.com</a> &nbsp;·&nbsp;<a href="https://wa.me/260972008816">WhatsApp</a></footer>
+</body>
+</html>
